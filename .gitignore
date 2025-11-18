@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files
+*.csv
+*.json
+*.xlsx
+
+# Visualizations
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Analysis results
+*_summary.txt
+*_report.txt
+
+# Credentials (PENTING!)
+credentials.py
+config.py
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Selenium
+chromedriver.exe
+geckodriver.exe
